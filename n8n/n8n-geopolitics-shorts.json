@@ -2,6 +2,45 @@
   "name": "GeoBroll — Automated Geopolitics YouTube Shorts",
   "nodes": [
     {
+      "parameters": {
+        "content": "## Automated Editorial Globe B-Roll for YouTube Shorts (GeoBroll)\n\nGenerates deterministic **1080p 30fps H.264 (`yuv420p`)** dot-matrix globe MP4 animations (*Vox / The Times* aesthetic) with exact `ISO_A3` country borders, animated geodesic arrows, and callout boxes — without After Effects, GeoLayers, or headless Chrome.\n\n### How it works\n1. **Submit GeoBroll Render** (`POST /api/v1/renders`) queues an async cloud render (~15s).\n2. **Wait 4s + Poll Render Status** loops until `status === \"COMPLETED\"` (and exits cleanly if `FAILED`, refunding 1 credit).\n3. **Download MP4** fetches the 24-hour S3 Presigned MP4 file ready for Premiere, DaVinci, CapCut, or FFmpeg.\n\n### Setup & Cost\n- Get **3 free trial renders** via Google/YouTube or TikTok SSO at `https://geobroll.com/#connect` (paid pack: **$5 for 20 clean clips = $0.25/clip**, no subscription).\n- Replace `gm_live_YOUR_API_KEY` in **Submit GeoBroll Render** and **Poll Render Status** with your `gm_live_...` key.",
+        "height": 420,
+        "width": 520,
+        "color": 4
+      },
+      "id": "1a2b3c4d-0000-4000-8000-000000000000",
+      "name": "Workflow Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [-320, 120]
+    },
+    {
+      "parameters": {
+        "content": "### 1. Trigger & Submit Render\nConfigure `theme`, `aspect_ratio` (`9:16` Shorts or `16:9` YouTube), `highlight_countries`, `camera_path`, `arrows`, and `callouts`.",
+        "height": 260,
+        "width": 460,
+        "color": 6
+      },
+      "id": "1a2b3c4d-0008-4000-8000-000000000008",
+      "name": "Step 1 Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [220, 100]
+    },
+    {
+      "parameters": {
+        "content": "### 2. Async Poll Loop & Download\nPolls every 4s until `COMPLETED`, stops safely on `FAILED`, then downloads the binary MP4.",
+        "height": 260,
+        "width": 860,
+        "color": 5
+      },
+      "id": "1a2b3c4d-0009-4000-8000-000000000009",
+      "name": "Step 2 Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [700, 100]
+    },
+    {
       "parameters": {},
       "id": "1a2b3c4d-0001-4000-8000-000000000001",
       "name": "Manual Trigger",
