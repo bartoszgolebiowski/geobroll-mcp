@@ -1,4 +1,4 @@
-﻿# GeoBroll — Remote MCP Server & Editorial Globe B-Roll API
+# GeoBroll — Remote MCP Server & Editorial Globe B-Roll API
 
 Deterministic **1080p 30fps H.264 (`yuv420p`) dot-matrix editorial globe MP4 animations** (*Vox / Johnny Harris / The Times* aesthetic) via stateless Remote MCP (`https://geobroll.com/mcp`) and REST API (`https://geobroll.com/api/v1/renders`).
 

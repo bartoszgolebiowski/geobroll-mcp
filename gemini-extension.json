@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "geobroll-mcp",
   "version": "1.0.0",
   "description": "Render deterministic 1080p editorial dot-matrix globe MP4 animations via Remote MCP.",
