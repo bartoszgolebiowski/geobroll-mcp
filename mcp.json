@@ -1,0 +1,10 @@
+﻿{
+  "mcpServers": {
+    "geobroll": {
+      "url": "https://geobroll.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${GEOBROLL_API_KEY}"
+      }
+    }
+  }
+}

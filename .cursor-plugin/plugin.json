@@ -1,0 +1,14 @@
+﻿{
+  "name": "geobroll",
+  "displayName": "GeoBroll — Editorial Globe B-Roll",
+  "version": "1.0.0",
+  "description": "Render deterministic 1080p 30fps Vox-style dot-matrix globe MP4 animations via Remote MCP.",
+  "author": {
+    "name": "GeoBroll",
+    "url": "https://geobroll.com"
+  },
+  "homepage": "https://geobroll.com",
+  "repository": "https://github.com/bartoszgolebiowski/geobroll-mcp",
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}
