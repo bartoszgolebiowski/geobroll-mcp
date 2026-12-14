@@ -1,26 +1,26 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.bartoszgolebiowski/geobroll",
-  "title": "GeoBroll",
-  "description": "Stateless Remote MCP server that renders deterministic 1080p editorial dot-matrix globe MP4 animations (Vox / The Times aesthetic) with exact ISO_A3 borders, geodesic arrows, and callouts.",
-  "version": "1.0.0",
-  "websiteUrl": "https://geobroll.com",
-  "repository": {
-    "url": "https://github.com/bartoszgolebiowski/geobroll-mcp",
-    "source": "github"
-  },
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://geobroll.com/mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Bearer token (Bearer gm_live_...) from https://geobroll.com/#connect",
-          "isRequired": true,
-          "isSecret": true
-        }
-      ]
-    }
-  ]
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.bartoszgolebiowski/geobroll",
+    "title":  "GeoBroll",
+    "description":  "Render 1080p Vox-style dot-matrix globe MP4 animations with ISO_A3 borders, arrows \u0026 callouts.",
+    "version":  "1.0.0",
+    "websiteUrl":  "https://geobroll.com",
+    "repository":  {
+                       "url":  "https://github.com/bartoszgolebiowski/geobroll-mcp",
+                       "source":  "github"
+                   },
+    "remotes":  [
+                    {
+                        "type":  "streamable-http",
+                        "url":  "https://geobroll.com/mcp",
+                        "headers":  [
+                                        {
+                                            "name":  "Authorization",
+                                            "description":  "Bearer token (Bearer gm_live_...) from https://geobroll.com/#connect",
+                                            "isRequired":  true,
+                                            "isSecret":  true
+                                        }
+                                    ]
+                    }
+                ]
 }
